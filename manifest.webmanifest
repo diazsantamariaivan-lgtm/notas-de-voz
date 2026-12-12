@@ -1,0 +1,17 @@
+{
+  "name": "Notas de voz",
+  "short_name": "Notas de voz",
+  "description": "Sube una nota de voz y te devuelve el resumen y las tareas. También lee documentos en voz alta.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f3f0",
+  "theme_color": "#2f5d4e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

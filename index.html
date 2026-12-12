@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2f5d4e">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Notas de voz">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Notas de voz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,500..800&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+/* Dirección: panel de máquina-herramienta. Verde de bancada (pintura de máquina de taller),
+   papel frío para el trabajo, naranja solo para la acción principal y el progreso.
+   Lo memorable: la pantalla verde con la onda real del audio. Todo lo demás, sobrio. */
+:root{color-scheme:light dark;
+--paper:light-dark(#f1f3f0,#121614);--card:light-dark(#ffffff,#1a1f1c);--ink:light-dark(#1b1f1d,#e9ece9);--soft:light-dark(#5a635e,#a2aba5);
+--line:light-dark(#d3d9d4,#2d3531);--plate:light-dark(#e5e9e5,#232a26);
+--mach:light-dark(#2f5d4e,#24473c);--machDeep:light-dark(#234a3e,#1a362e);--onMach:#eef3ef;--onMachSoft:#a9c4b8;
+--sig:#e8730c;--marca:#e8730c;--sigInk:light-dark(#b84300,#ff9a5c);--ok:light-dark(#1f7a4d,#5cc98f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,7.5vw,40px);font-weight:800;font-stretch:72%;letter-spacing:-.01em}
+h2{font-size:26px;font-weight:800;font-stretch:78%}
+h3{font-size:17px;font-weight:700;font-stretch:88%}
+.wrap{max-width:720px;margin:0 auto;padding:0 max(4vw,16px)}
+.view{padding:18px 0 40px}
+.view[hidden]{display:none}
+.vhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:6px 0 14px}
+.vhead p{margin:4px 0 0;color:var(--soft);font-size:15px}
+
+/* pantalla de máquina */
+.panel{background:var(--mach);color:var(--onMach);border-radius:20px;padding:16px 16px 12px;box-shadow:inset 0 -6px 0 var(--machDeep)}
+.panel .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.panel h1{color:var(--onMach)}
+.panel .dur{font:800 34px/1 Archivo,sans-serif;font-stretch:70%;font-variant-numeric:tabular-nums;color:var(--onMach);white-space:nowrap}
+.trace{position:relative;margin-top:10px;border-radius:12px;background:var(--machDeep);overflow:hidden}
+.trace canvas{display:block;width:100%;height:150px}
+.tag{margin-top:10px;font-size:14px;color:var(--onMachSoft);min-height:2.6em}
+.tag b{display:block;color:var(--onMach);font:700 16px/1.3 Archivo,sans-serif;font-stretch:88%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+.btn{appearance:none;border:0;border-radius:14px;min-height:52px;padding:12px 18px;font:700 17px/1.1 Archivo,sans-serif;font-stretch:90%;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible,.tab:focus-visible{outline:3px solid var(--sig);outline-offset:2px}
+.btn:disabled{opacity:.45;cursor:default}
+.main{background:var(--sig);color:#1d0b00;width:100%}
+.sec{background:var(--card);border:1.5px solid var(--line)}
+.onpanel{background:rgba(255,255,255,.1);color:var(--onMach);border:1.5px solid rgba(255,255,255,.22);width:100%;margin-top:10px}
+.ghost{background:none;color:var(--soft);min-height:44px;padding:8px 10px;font-size:15px;white-space:nowrap}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.row>.btn{flex:1 1 150px}
+input[type=file]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.hint{margin:10px 2px 0;color:var(--soft);font-size:14px}
+.muted{color:var(--soft);font-size:14px}
+
+.state{margin-top:14px;padding:14px 16px;border-left:4px solid var(--sig);background:var(--card);border-radius:0 14px 14px 0}
+.state b{font-family:Archivo,sans-serif;font-stretch:88%;font-size:18px}
+.bar{height:10px;background:var(--plate);border-radius:6px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--sig);transition:width .3s}
+.live{margin-top:10px;color:var(--soft);font-size:15px;max-height:9.5em;overflow:auto}
+
+.tipos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:14px 0 2px}
+.tipos label{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;min-height:44px}
+.tipos label:has(input:checked){border-color:var(--mach);box-shadow:inset 0 0 0 1.5px var(--mach)}
+.tipos input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--mach);flex:none}
+.tipos span{font-size:14px;color:var(--soft)}
+.tipos span b{display:block;color:var(--ink);font:700 16px/1.25 Archivo,sans-serif;font-stretch:88%}
+
+/* ficha de la nota: un parte de trabajo */
+.sheet{margin-top:22px;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:18px 18px 10px;border-top:6px solid var(--mach)}
+.sheet .meta{color:var(--soft);font-size:14px;margin:6px 0 12px}
+.sheet p.res{font-size:17px;margin:0 0 14px}
+.sheet h3{margin-top:6px}
+.sheet ul{margin:6px 0 16px;padding-left:20px}
+.sheet li{margin:5px 0}
+.sheet li::marker{color:var(--mach)}
+.task{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.task input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--mach);flex:none}
+.task.done span{text-decoration:line-through;color:var(--soft)}
+.task small{display:block;color:var(--sigInk);font-weight:600;font-size:14px}
+details{border-top:1px solid var(--line);padding:10px 0}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+details p{white-space:pre-wrap;color:var(--soft);font-size:15px}
+.claude{margin:6px 0 14px;padding:14px;border:1.5px dashed var(--mach);border-radius:14px}
+.search,.field{width:100%;font:16px "Public Sans",sans-serif;padding:12px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);min-height:48px}
+textarea.search,textarea.field{min-height:120px;resize:vertical;margin-top:12px}
+.search{margin:4px 0 8px}
+.confirm{margin-top:10px;padding:12px;border:1.5px solid var(--sig);border-radius:14px;display:none}
+.confirm.on{display:block}
+
+/* lista */
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:14px;margin-top:8px;padding:13px 14px;color:var(--ink);font:inherit;cursor:pointer}
+.item b{font-family:Archivo,sans-serif;font-stretch:88%;font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.item span{color:var(--soft);font-size:14px;white-space:nowrap}
+.item em{grid-column:1/-1;font-style:normal;color:var(--soft);font-size:14px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.empty{color:var(--soft);padding:16px 0}
+
+/* ajustes */
+.grupo{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px;margin-top:14px}
+.grupo>h3{margin-bottom:4px}
+.grupo label{display:block;margin-top:10px}
+.grupo .tipos label{display:flex;margin-top:0}
+.grupo select{font:16px "Public Sans",sans-serif;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);min-height:44px;max-width:100%}
+.pasos{padding-left:20px;margin:8px 0}.pasos li{margin:6px 0}
+.pasos a,.priv a{color:var(--sigInk)}
+#keyMsg.ok{color:var(--ok);font-weight:600}#keyMsg.mal{color:var(--sigInk);font-weight:600}
+.check{display:flex!important;align-items:center;gap:10px;min-height:44px}
+.check input{width:22px;height:22px;accent-color:var(--mach)}
+.priv{color:var(--soft);font-size:14px;margin-top:18px}
+
+/* documento a voz */
+.docbar{display:flex;justify-content:space-between;color:var(--soft);font-size:14px;margin-top:6px}
+.leyendo{margin-top:12px;padding:12px 14px;border-radius:14px;background:var(--plate);font-size:17px;min-height:3em}
+audio{width:100%;margin-top:12px}
+
+/* firma de marca: esquina doblada naranja */
+.panel,.sheet,.grupo,.item{position:relative}
+.panel::after,.sheet::after,.grupo::after,.item::after{content:"";position:absolute;top:0;right:0;width:16px;height:16px;background:linear-gradient(225deg,var(--paper) 50%,var(--marca) 50%);border-bottom-left-radius:3px;pointer-events:none}
+.panel::after{width:26px;height:26px;border-top-right-radius:20px;border-bottom-left-radius:4px}
+.sheet::after{top:-6px;right:-1.5px;width:22px;height:22px;border-top-right-radius:18px}
+.grupo::after{top:-1.5px;right:-1.5px;border-top-right-radius:18px}
+.item::after{top:-1.5px;right:-1.5px;border-top-right-radius:14px}
+.marca{width:32px;height:40px;flex:none;margin-right:10px;align-self:center}
+.panel .top{align-items:center}
+.panel .top h1{flex:1}
+/* barra de pestañas */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1.5px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs .in{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+.tab{appearance:none;background:none;border:0;color:var(--soft);font:600 12.5px/1.2 "Public Sans",sans-serif;padding:9px 2px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;cursor:pointer;min-height:60px;position:relative}
+.tab svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tab[aria-selected=true]{color:var(--mach)}
+.tab[aria-selected=true]::before{content:"";position:absolute;top:-1.5px;left:22%;right:22%;height:3px;border-radius:0 0 3px 3px;background:var(--mach)}
+:root:not([data-theme=light]) .tab[aria-selected=true]{color:light-dark(var(--mach),#7fc2a8)}
+.tab .badge{position:absolute;top:6px;left:calc(50% + 6px);background:var(--sig);color:#1d0b00;font-size:11px;font-weight:700;border-radius:9px;padding:0 5px;line-height:17px}
+
+.toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(30px);opacity:0;background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:14px;font-weight:600;transition:transform .25s,opacity .25s;max-width:90vw;z-index:9;pointer-events:none}
+.toast.on{transform:translateX(-50%) translateY(0);opacity:1}
+.ver{color:var(--soft);font-size:13px;margin-top:10px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){.bar i,.toast{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ======================= AUDIO A TEXTO ======================= -->
+<section class="view" id="v-audio" aria-label="Audio a texto">
+  <div class="panel">
+    <div class="top"><svg class="marca" viewBox="120 80 272 340" aria-hidden="true"><path d="M146,246 A110,110 0 0 0 366,246" fill="none" stroke="#eef3ef" stroke-width="22" stroke-linecap="round"/><line x1="256" y1="356" x2="256" y2="398" stroke="#eef3ef" stroke-width="22" stroke-linecap="round"/><line x1="210" y1="404" x2="302" y2="404" stroke="#eef3ef" stroke-width="22" stroke-linecap="round"/><path d="M186,96 H280 L326,142 V262 A70,70 0 0 1 186,262 Z" fill="#eef3ef"/><path d="M280,96 V142 H326 Z" fill="#e8730c"/><g stroke="#2f5d4e" stroke-width="17" stroke-linecap="round"><line x1="218" y1="180" x2="294" y2="180"/><line x1="218" y1="220" x2="294" y2="220"/><line x1="218" y1="260" x2="266" y2="260"/></g></svg><h1>Notas de voz</h1><span class="dur" id="dur">0:00</span></div>
+    <div class="trace"><canvas id="wave" aria-hidden="true"></canvas></div>
+    <div class="tag" id="tag"><b>Ningún audio elegido</b>Notas de WhatsApp, grabadora, mp3, m4a…</div>
+    <button class="btn onpanel" id="pick" type="button">Elegir audio</button><input type="file" id="file" tabindex="-1" aria-hidden="true">
+  </div>
+  <p class="hint">Las notas de WhatsApp están en Archivos › WhatsApp › Media › WhatsApp Voice Notes. En el ordenador puedes arrastrar el audio aquí.</p>
+  <div id="tipoBox"><div class="tipos" role="radiogroup" aria-label="Tipo de resumen">
+    <label><input type="radio" name="tipoA" value="completo" checked> <span><b>Completo</b>Resumen, puntos clave y tareas</span></label>
+    <label><input type="radio" name="tipoA" value="puntos"> <span><b>Por puntos</b>Solo lo más importante, en orden</span></label>
+  </div></div>
+  <div class="row"><button class="btn main" id="go" disabled>Transcribir y resumir</button></div>
+  <div class="state" id="state" hidden>
+    <b id="stTitle">Preparando…</b>
+    <div class="muted" id="stText"></div>
+    <div class="bar"><i id="stBar"></i></div>
+    <div class="live" id="live"></div>
+    <div class="row"><button class="btn ghost" id="cancel">Cancelar</button></div>
+  </div>
+
+  <article class="sheet" id="sheet" hidden aria-live="polite">
+    <h2 id="nTitle"></h2>
+    <div class="meta" id="nMeta"></div>
+    <p class="res" id="nRes"></p>
+    <div id="nPuntosBox"><h3>Puntos clave</h3><ul id="nPuntos"></ul></div>
+    <div id="nTareasBox"><h3>Tareas</h3><div id="nTareas"></div></div>
+    <details><summary>Transcripción completa</summary><p id="nTrans"></p></details>
+    <div class="claude" id="claudeBox">
+      <h3>Sacar el resumen</h3>
+      <div class="tipos" role="radiogroup" aria-label="Tipo de resumen">
+        <label><input type="radio" name="tipo" value="completo" checked> <span><b>Completo</b>Resumen, puntos clave y tareas</span></label>
+        <label><input type="radio" name="tipo" value="puntos"> <span><b>Por puntos</b>Solo lo más importante, en orden</span></label>
+      </div>
+      <div class="row" id="groqResRow"><button class="btn main" id="groqRes">Resumir otra vez (automático)</button></div>
+      <p class="muted" style="margin:10px 0 0">O a mano con Claude: 1) Pulsa «Resumir en Claude»: se abre Claude con todo ya escrito (si sale vacío, pulsa «Copiar para Claude» y pégalo). 2) Copia la respuesta de Claude y pégala aquí.</p>
+      <div class="row"><a class="btn sec" id="toClaude" href="#" target="_blank" rel="noopener">Resumir en Claude</a><button class="btn sec" id="copyP">Copiar para Claude</button></div>
+      <textarea id="paste" class="search" rows="5" placeholder="Pega aquí la respuesta de Claude…" aria-label="Respuesta de Claude"></textarea>
+      <div class="row"><button class="btn sec" id="pasteBtn">Pegar</button><button class="btn main" id="saveRes">Guardar resumen</button></div>
+    </div>
+    <div class="row">
+      <button class="btn sec" id="word1">Descargar en Word</button>
+      <a class="btn sec" id="wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+    </div>
+    <div class="row">
+      <button class="btn ghost" id="copy">Copiar resumen</button>
+      <button class="btn ghost" id="redo">Cambiar resumen</button>
+      <button class="btn ghost" id="copyT">Copiar transcripción</button>
+      <button class="btn ghost" id="toVoz">Escucharlo</button>
+      <button class="btn ghost" id="del">Borrar</button>
+    </div>
+    <div class="confirm" id="confirm"><p style="margin:0 0 8px">¿Borrar esta nota? No se puede deshacer.</p>
+      <div class="row"><button class="btn main" id="delYes">Sí, borrar</button><button class="btn sec" id="delNo">No</button></div></div>
+  </article>
+</section>
+
+<!-- ======================= DOCUMENTO A VOZ ======================= -->
+<section class="view" id="v-doc" aria-label="Documento a voz" hidden>
+  <div class="vhead"><div><h2>Documento a voz</h2><p>Un PDF, un Word o un texto: te lo lee en voz alta o te hace un MP3.</p></div></div>
+  <div class="row" style="margin-top:0"><button class="btn sec" id="docPick" type="button">Elegir documento</button><input type="file" id="docFile" accept=".pdf,.docx,.txt,.md,.csv,application/pdf,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document" tabindex="-1" aria-hidden="true"></div>
+  <textarea id="docText" class="field" rows="8" placeholder="…o escribe o pega aquí el texto" aria-label="Texto a leer"></textarea>
+  <div class="docbar"><span id="docName">Sin documento</span><span id="docInfo"></span></div>
+
+  <div class="grupo">
+    <h3>Escuchar ahora</h3>
+    <p class="muted" style="margin:2px 0 0">Con la voz del teléfono. Gratis y sin internet.</p>
+    <label>Voz <select id="sVoz"></select></label>
+    <label>Velocidad <select id="sVel"><option value="0.85">Despacio</option><option value="1" selected>Normal</option><option value="1.2">Algo rápido</option><option value="1.5">Rápido</option></select></label>
+    <div class="row"><button class="btn main" id="sPlay">Leer en voz alta</button><button class="btn sec" id="sPause" disabled>Pausa</button><button class="btn sec" id="sStop" disabled>Parar</button></div>
+    <div class="leyendo" id="sNow" hidden></div>
+  </div>
+
+  <div class="grupo">
+    <h3>Crear archivo MP3</h3>
+    <p class="muted" style="margin:2px 0 0">Para guardarlo o mandarlo por WhatsApp. Se hace en el teléfono, sin claves. La primera vez descarga la voz (unos 65 MB).</p>
+    <label>Voz <select id="mVoz"><option value="h">Hombre</option><option value="m">Mujer</option></select></label>
+    <div class="row"><button class="btn main" id="mGo">Crear MP3</button></div>
+    <div class="state" id="mState" hidden><b id="mTitle"></b><div class="muted" id="mText"></div><div class="bar"><i id="mBar"></i></div>
+      <div class="row"><button class="btn ghost" id="mCancel">Cancelar</button></div></div>
+    <div id="mOut" hidden>
+      <audio id="mAudio" controls></audio>
+      <div class="row"><a class="btn sec" id="mDown" href="#">Descargar MP3</a></div>
+      <p class="muted" id="mSize"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= GUARDADAS ======================= -->
+<section class="view" id="v-lista" aria-label="Guardadas" hidden>
+  <div class="vhead"><div><h2>Guardadas</h2><p id="storeNote"></p></div></div>
+  <input class="search" id="q" type="search" placeholder="Buscar en las notas…" aria-label="Buscar">
+  <div class="row" style="margin-top:4px"><button class="btn sec" id="wordAll" hidden>Descargar todas en Word</button></div>
+  <div id="list"></div>
+</section>
+
+<!-- ======================= AJUSTES ======================= -->
+<section class="view" id="v-ajustes" aria-label="Ajustes" hidden>
+  <div class="vhead"><div><h2>Ajustes</h2></div></div>
+  <div class="grupo" id="ajustes">
+    <h3>Cómo transcribir</h3>
+    <div class="tipos" role="radiogroup" aria-label="Cómo transcribir">
+      <label><input type="radio" name="motor" value="groq" checked> <span><b>Por internet (Groq)</b>En segundos, más preciso y resume solo</span></label>
+      <label><input type="radio" name="motor" value="local"> <span><b>En el móvil</b>Sin internet, pero lento</span></label>
+    </div>
+    <div id="localBox">
+      <label>Calidad <select id="cal"><option value="alta">Alta (recomendada)</option><option value="rapida">Rápida (menos precisa)</option></select></label>
+      <label class="check"><input type="checkbox" id="gpu" checked> Usar la gráfica del móvil</label>
+    </div>
+    <label>Idioma del audio <select id="lang">
+      <option value="spanish">Español</option><option value="english">Inglés</option><option value="french">Francés</option>
+      <option value="portuguese">Portugués</option><option value="german">Alemán</option><option value="italian">Italiano</option></select></label>
+  </div>
+  <div class="grupo" id="groqBox">
+    <h3>Clave de Groq</h3>
+    <p class="muted" id="keyMsg" style="margin:4px 0 0"></p>
+    <input id="key" type="password" class="search" style="margin-top:10px" autocomplete="off" spellcheck="false" placeholder="Pega aquí la clave (empieza por gsk_)" aria-label="Clave de Groq">
+    <div class="row"><button class="btn main" id="keyTest">Guardar y probar</button><button class="btn ghost" id="keyDel">Borrar clave</button></div>
+    <details id="keyHelp"><summary>Cómo conseguir la clave (gratis, 2 minutos)</summary>
+      <ol class="pasos">
+        <li>Entra en <a href="https://console.groq.com/keys" target="_blank" rel="noopener">console.groq.com/keys</a> con tu cuenta de Google. No pide tarjeta.</li>
+        <li>Pulsa «Create API Key», ponle de nombre «notas de voz» y pulsa «Submit».</li>
+        <li>Copia la clave que aparece (empieza por <b>gsk_</b>). Groq solo la enseña una vez.</li>
+        <li>Vuelve aquí, pégala arriba y pulsa «Guardar y probar».</li>
+        <li>Para más privacidad: en <a href="https://console.groq.com/settings/data-controls" target="_blank" rel="noopener">console.groq.com/settings/data-controls</a> activa «Zero Data Retention».</li>
+      </ol>
+    </details>
+    <h3 style="margin-top:14px">Palabras que sueles decir</h3>
+    <p class="muted" style="margin:4px 0 0">Nombres de sitios, marcas o clientes. Ayudan a que los escriba bien.</p>
+    <textarea id="vocab" class="search" rows="3" aria-label="Palabras que sueles decir"></textarea>
+  </div>
+  <div class="grupo">
+    <h3>Copia de seguridad</h3>
+    <p class="muted" style="margin:4px 0 0">Guarda todas tus notas en un archivo para recuperarlas en otro móvil o si borras el navegador.</p>
+    <div class="row"><button class="btn sec" id="xlsx" hidden>Guardar copia</button><button class="btn sec" id="imp">Recuperar copia</button><input type="file" id="impFile" accept=".xlsx" tabindex="-1" aria-hidden="true"></div>
+  </div>
+  <p class="priv" id="privTxt"></p>
+  <p class="ver">Versión 3.3</p>
+</section>
+</div>
+
+<nav class="tabs" aria-label="Secciones"><div class="in" role="tablist">
+  <button class="tab" role="tab" data-v="audio" aria-selected="true"><svg viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Audio</button>
+  <button class="tab" role="tab" data-v="doc" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12v4M12 10v8M15 13v2"/></svg>Documento</button>
+  <button class="tab" role="tab" data-v="lista" aria-selected="false"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Guardadas<span class="badge" id="badge" hidden></span></button>
+  <button class="tab" role="tab" data-v="ajustes" aria-selected="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Ajustes</button>
+</div></nav>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" defer></script>
+<script>
+{
+const VERSION = '3.3';
+const LS_KEY = 'notasVoz.v1', LS_LANG = 'notasVoz.idioma';
+const $ = id => document.getElementById(id);
+const S = { file:null, audio:null, dur:0, done:0, total:0, note:null, notes:[], busy:false, pool:[], poolCal:null, dlOculta:false, store:null, wake:null };
+
+// ---------- utilidades ----------
+const pad = n => String(n).padStart(2,'0');
+const fecha = iso => { const d = new Date(iso); return pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear()+' '+pad(d.getHours())+':'+pad(d.getMinutes()); };
+const mmss = s => Math.floor(s/60)+':'+pad(Math.round(s%60));
+const mb = b => (b/1e6).toLocaleString('es-ES',{maximumFractionDigits:0})+' MB';
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+let toastT; const toast = t => { const e=$('toast'); e.textContent=t; e.classList.add('on'); clearTimeout(toastT); toastT=setTimeout(()=>e.classList.remove('on'),2600); };
+const lsGet = (k,d) => { try { const v = localStorage.getItem(k); return v==null?d:JSON.parse(v); } catch(e){ return d; } };
+const lsSet = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch(e){ return false; } };
+
+// ---------- almacenamiento: base de datos de Claude o, si no, este navegador ----------
+const local = {
+  nombre:'este teléfono',
+  async list(){ return lsGet(LS_KEY, []); },
+  async put(n){ const a = lsGet(LS_KEY, []).filter(x=>x.id!==n.id); a.unshift(n); if(!lsSet(LS_KEY, a)) throw new Error('No hay espacio para guardar'); },
+  async del(id){ lsSet(LS_KEY, lsGet(LS_KEY, []).filter(x=>x.id!==id)); }
+};
+async function initStore(){
+  S.store = local; S.notes = await local.list();
+  S.notes.sort((a,b)=> (b.creada||'').localeCompare(a.creada||''));
+  $('storeNote').textContent = 'Se guardan solo en este teléfono. De vez en cuando haz una copia en Ajustes.';
+  renderList();
+}
+async function save(n){
+  const i = S.notes.findIndex(x=>x.id===n.id); if (i>=0) S.notes[i]=n; else S.notes.unshift(n);
+  renderList();
+  try { await S.store.put(n); } catch(e) {
+    try { await local.put(n); toast('Guardado solo en este teléfono'); } catch(e2) { toast('No se pudo guardar'); }
+  }
+}
+
+// ---------- onda ----------
+function drawWave(){
+  const c = $('wave'), w = c.clientWidth, h = c.clientHeight, dpr = devicePixelRatio||1;
+  c.width = w*dpr; c.height = h*dpr; const g = c.getContext('2d'); g.scale(dpr,dpr); g.clearRect(0,0,w,h);
+  const cs = getComputedStyle(document.documentElement);
+  const ink = 'rgba(238,243,239,.28)';
+  const mid = h*0.6, amp = h*0.34, step = 3;
+  g.strokeStyle = ink; g.lineWidth = 1; g.setLineDash([2,4]); g.beginPath(); g.moveTo(0,mid); g.lineTo(w,mid); g.stroke(); g.setLineDash([]);
+  if (!S.audio) {
+    g.strokeStyle = ink; g.lineWidth = 2; g.beginPath();
+    for (let x=0;x<=w;x+=2){ const y = mid + Math.sin(x/9)*Math.sin(x/53)*amp*0.35; x?g.lineTo(x,y):g.moveTo(x,y); }
+    g.stroke(); return;
+  }
+  const a = S.audio, n = Math.floor(w/step), per = Math.max(1, Math.floor(a.length/n));
+  let peak = 0.0001; const vals = new Float32Array(n);
+  for (let i=0;i<n;i++){ let m=0; const o=i*per; for (let j=0;j<per;j+=8){ const v=Math.abs(a[o+j]||0); if(v>m)m=v; } vals[i]=m; if(m>peak)peak=m; }
+  const doneX = S.total ? w*(S.done/S.total) : 0;
+  for (let i=0;i<n;i++){
+    const x = i*step, hh = Math.max(1.5, vals[i]/peak*amp);
+    g.fillStyle = x < doneX ? '#e8730c' : 'rgba(238,243,239,.78)';
+    g.fillRect(x, mid-hh, 2, hh*2);
+  }
+}
+const waveObs = new ResizeObserver(drawWave); waveObs.observe($('wave'));
+
+// ---------- audio ----------
+async function decode(file){
+  const buf = await file.arrayBuffer();
+  const tmp = new OfflineAudioContext(1, 1, 44100);
+  const dec = await tmp.decodeAudioData(buf);
+  const len = Math.max(1, Math.ceil(dec.duration*16000));
+  const off = new OfflineAudioContext(1, len, 16000);
+  const src = off.createBufferSource(); src.buffer = dec; src.connect(off.destination); src.start();
+  const r = await off.startRendering();
+  return { audio: r.getChannelData(0), dur: dec.duration };
+}
+// corta en trozos de hasta ~29 s buscando un silencio, para no partir palabras
+function trozos(a, max = 29, minS = 18){
+  const SR=16000, F=1600, frames = Math.ceil(a.length/F), rms = new Float32Array(frames);
+  for (let i=0;i<frames;i++){ let s=0; const o=i*F; const e=Math.min(a.length,o+F); for(let j=o;j<e;j++) s+=a[j]*a[j]; rms[i]=Math.sqrt(s/Math.max(1,e-o)); }
+  const out=[]; let start=0;
+  while (start < a.length) {
+    if (a.length - start <= max*SR) { out.push([start, a.length]); break; }
+    let best = start + max*SR, bestV = Infinity;
+    for (let f = Math.floor((start+minS*SR)/F); f <= Math.floor((start+max*SR)/F); f++) if (rms[f] < bestV) { bestV = rms[f]; best = f*F + F/2; }
+    out.push([start, best]); start = best;
+  }
+  return out.map(([s,e]) => { let m=0; for (let f=Math.floor(s/F); f<Math.ceil(e/F); f++) if (rms[f]>m) m=rms[f]; return { s, e, silencio: m < 0.008 }; });
+}
+const ALUCIN = [/subt[ií]tulos? (realizados? )?por la comunidad de amara\.org/gi, /gracias por ver el v[ií]deo\.?/gi, /¡?suscr[ií]bete!?/gi, /amara\.org/gi];
+const limpia = t => { for (const r of ALUCIN) t = t.replace(r,''); return t.replace(/\s+/g,' ').trim(); };
+
+// ---------- motor de voz ----------
+// Esta función se usa tal cual dentro de cada proceso aparte (o en la página si no se puede).
+function crearMotor(emit){
+  const URLTF = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js';
+  let cargado = null, dispositivo = 'wasm', gpuFallo = false;
+  const opts = d => ({ language: d.idioma || 'spanish', task: 'transcribe', return_timestamps: false });
+  async function gpuOk(){ try { if (!self.navigator || !navigator.gpu) return false; return !!(await navigator.gpu.requestAdapter()); } catch(e){ return false; } }
+  function cargar(d){
+    if (cargado) return cargado;
+    cargado = (async () => {
+      const { pipeline, env } = await import(URLTF);
+      env.allowRemoteModels = true; env.allowLocalModels = false;
+      try { await caches.open('notas-voz-test'); env.useBrowserCache = true; } catch(e){ env.useBrowserCache = false; }
+      try { env.backends.onnx.wasm.numThreads = 1; } catch(e){}
+      env.useWasmCache = false; // Safari no deja cargar el motor desde un blob
+      const vistos = {};
+      const progress_callback = p => { if (p.status === 'progress' && p.total) { vistos[p.file] = p; let l=0,t=0; for (const k in vistos){ l+=vistos[k].loaded; t+=vistos[k].total; } emit({ tipo:'descarga', loaded:l, total:t }); } };
+      const id = 'onnx-community/' + d.modelo;
+      if (d.gpu && await gpuOk()) {
+        try {
+          const p = await pipeline('automatic-speech-recognition', id, { device:'webgpu', dtype:d.dtypeGpu || d.dtype, progress_callback });
+          // prueba rápida: si la gráfica falla o se atasca, se usa el procesador
+          await Promise.race([p(new Float32Array(16000), opts(d)), new Promise((_, ko) => setTimeout(() => ko(new Error('lenta')), 90000))]);
+          dispositivo = 'webgpu'; return p;
+        } catch(e) { gpuFallo = true; /* sigue con el procesador */ }
+      }
+      const p = await pipeline('automatic-speech-recognition', id, { device:'wasm', dtype:d.dtype, progress_callback });
+      dispositivo = 'wasm'; return p;
+    })();
+    cargado.catch(() => { cargado = null; });
+    return cargado;
+  }
+  return async d => {
+    try {
+      if (d.tipo === 'cargar') { await cargar(d); emit({ tipo:'listo', dispositivo, gpuFallo }); }
+      else if (d.tipo === 'trozo') { const p = await cargar(d); const out = await p(d.audio, opts(d)); emit({ tipo:'texto', id:d.id, texto:(out && out.text ? out.text : '').trim() }); }
+    } catch(e) { emit({ tipo:'error', id:d.id, mensaje:String(e && e.message ? e.message : e) }); }
+  };
+}
+const MODELOS = {
+  alta:   { id:'whisper-small', dtype:{ encoder_model:'q4', decoder_model_merged:'q4' }, dtypeGpu:{ encoder_model:'q4', decoder_model_merged:'q4' }, ritmo:2.2 },
+  rapida: { id:'whisper-base',  dtype:{ encoder_model:'q8', decoder_model_merged:'q8' }, dtypeGpu:{ encoder_model:'fp32', decoder_model_merged:'q4' }, ritmo:1 }
+};
+const calidad = () => MODELOS[$('cal').value] ? $('cal').value : 'alta';
+const msgCargar = () => { const c = MODELOS[calidad()]; return { tipo:'cargar', modelo:c.id, dtype:c.dtype, dtypeGpu:c.dtypeGpu, idioma:$('lang').value }; };
+let usarLocal = false, hayCache = false;
+(async () => { try { await caches.open('notas-voz-test'); hayCache = true; } catch(e){ hayCache = false; } })();
+// cuántos motores a la vez según los núcleos y la memoria del teléfono
+function cuantos(){
+  const hc = navigator.hardwareConcurrency || 2, mem = navigator.deviceMemory || 4;
+  // el modelo de calidad alta ocupa mucha memoria: uno solo para que el navegador no cierre la página
+  if (calidad() === 'alta' || mem <= 2) return 1;
+  return Math.max(1, Math.min(mem >= 6 ? 3 : 2, Math.floor(hc/2)));
+}
+function crearProceso(){
+  if (!usarLocal) {
+    try {
+      const src = 'const h = (' + crearMotor.toString() + ')(d => postMessage(d)); self.onmessage = e => h(e.data);';
+      return new Worker(URL.createObjectURL(new Blob([src], { type:'text/javascript' })), { type:'module' });
+    } catch(e) { usarLocal = true; }
+  }
+  const m = { vivo:true, onmessage:null, onerror:null };
+  const h = crearMotor(d => { if (m.vivo && m.onmessage) m.onmessage({ data:d }); });
+  m.postMessage = d => setTimeout(() => h(d), 30); // deja pintar la pantalla entre trozos
+  m.terminate = () => { m.vivo = false; };
+  return m;
+}
+function Motor(){
+  const w = crearProceso(), me = { w, res:null, dispositivo:null };
+  w.onmessage = e => {
+    const m = e.data;
+    if (m.tipo === 'descarga') { if (!S.dlOculta) setState('Descargando el motor de voz', 'Solo la primera vez: '+mb(m.loaded)+' de '+mb(m.total)+'. Mejor con wifi.', m.loaded/m.total); return; }
+    const r = me.res; me.res = null; if (!r) return;
+    if (m.tipo === 'error') r.ko(new Error(m.mensaje)); else r.ok(m);
+  };
+  w.onerror = e => { if (e && e.preventDefault) e.preventDefault(); const r = me.res; me.res = null; r && r.ko(Object.assign(new Error((e && e.message) || 'El motor no arrancó'), { arranque:true })); };
+  me.llamar = msg => new Promise((ok, ko) => { me.res = { ok, ko }; w.postMessage(msg); });
+  me.cerrar = () => { try { w.terminate(); } catch(e){} const r = me.res; me.res = null; r && r.ko(new Error('cancelado')); };
+  return me;
+}
+function cerrarMotores(){ (S.pool||[]).forEach(m => m.cerrar()); S.pool = []; S.poolCal = null; }
+async function prepararMotores(){
+  const clave = calidad() + ($('gpu').checked ? '+gpu' : '');
+  if (S.pool && S.pool.length && S.poolCal === clave) return;
+  cerrarMotores();
+  let m = Motor();
+  try { const r = await m.llamar({ ...msgCargar(), gpu:$('gpu').checked }); m.dispositivo = r.dispositivo; m.gpuFallo = r.gpuFallo; }
+  catch(e) {
+    if (!e.arranque || usarLocal) throw e;
+    usarLocal = true; m.cerrar(); m = Motor();
+    const r = await m.llamar({ ...msgCargar(), gpu:$('gpu').checked }); m.dispositivo = r.dispositivo; m.gpuFallo = r.gpuFallo;
+  }
+  if (m.gpuFallo) { $('gpu').checked = false; lsSet('notasVoz.gpu', false); toast('La gráfica de este móvil no sirve aquí; uso el procesador'); }
+  S.pool = [m]; S.poolCal = calidad() + ($('gpu').checked ? '+gpu' : '');
+  // con la gráfica va uno solo; con el procesador se reparten los trozos entre varios núcleos
+  const n = cuantos();
+  if (m.dispositivo === 'wasm' && !usarLocal && hayCache && n > 1) {
+    setState('Preparando el motor', 'Usando '+n+' núcleos a la vez…', 0);
+    S.dlOculta = true;
+    const extra = Array.from({ length:n-1 }, () => Motor());
+    const r = await Promise.allSettled(extra.map(x => x.llamar({ ...msgCargar(), gpu:false })));
+    S.dlOculta = false;
+    extra.forEach((x, i) => { if (r[i].status === 'fulfilled') { x.dispositivo = 'wasm'; S.pool.push(x); } else x.cerrar(); });
+  }
+}
+// ---------- estado en pantalla ----------
+function setState(t, txt, frac){
+  $('state').hidden = false; $('stTitle').textContent = t; $('stText').textContent = txt || '';
+  $('stBar').style.width = (frac==null?0:Math.round(Math.min(1,frac)*100))+'%';
+}
+const endState = () => { $('state').hidden = true; $('live').textContent=''; };
+
+// ---------- resumen con Claude (en la app o web de Claude) ----------
+const tipoResumen = () => { const r = document.querySelector('input[name=tipoA]:checked'); return r ? r.value : 'completo'; };
+function promptFor(texto){
+  const formato = tipoResumen() === 'puntos'
+    ? 'TÍTULO: (máx. 8 palabras)\nPUNTOS CLAVE:\n- (solo lo más importante, de lo más a lo menos importante, máximo 8 puntos de una línea cada uno; incluye nombres, sitios, fechas, horas e importes)\nTAREAS:\n- qué hay que hacer (plazo, si se dice)'
+    : 'TÍTULO: (máx. 8 palabras)\nRESUMEN: (2 a 4 frases)\nPUNTOS CLAVE:\n- ...\nTAREAS:\n- qué hay que hacer (plazo, si se dice)';
+  return 'Eres el ayudante de un autónomo de cerrajería, carpintería metálica e instalación de puertas en Cantabria. '+
+  'Abajo va la transcripción automática de una nota de voz. Puede tener palabras mal oídas o nombres mal escritos: corrígelos solo cuando sea evidente y no inventes nada.\n\n'+
+  'Responde EXACTAMENTE con este formato, sin nada más:\n'+formato+'\n\n'+
+  'Si no hay tareas, pon «TAREAS:» y debajo «- Ninguna». Importes como 1.200 €.\n\nTRANSCRIPCIÓN:\n'+texto;
+}
+// lee lo que devuelve Claude y lo reparte en título, resumen, puntos y tareas
+function leerResumen(n, txt){
+  const lineas = txt.replace(/\r/g,'').split('\n'); let sec = null; const r = { titulo:'', resumen:[], puntos:[], tareas:[] };
+  const cab = (l, re) => { const m = l.match(re); return m ? m[1].trim() : null; };
+  for (let l of lineas) {
+    l = l.replace(/^\s*[*#>]+\s*/,'').replace(/\*\*/g,'').trim(); if (!l) continue;
+    let v;
+    if ((v = cab(l, /^t[ií]tulo\s*:\s*(.*)$/i)) !== null) { r.titulo = v; sec = null; continue; }
+    if ((v = cab(l, /^resumen\s*:\s*(.*)$/i)) !== null) { if (v) r.resumen.push(v); sec = 'resumen'; continue; }
+    if ((v = cab(l, /^puntos(?: clave)?\s*:\s*(.*)$/i)) !== null) { sec = 'puntos'; if (v) r.puntos.push(v); continue; }
+    if ((v = cab(l, /^tareas\s*:\s*(.*)$/i)) !== null) { sec = 'tareas'; if (v && !/^ninguna/i.test(v)) r.tareas.push(v); continue; }
+    const item = l.replace(/^([-•–·]|\d+[.)]|☐|✔)\s*/,'');
+    if (sec === 'puntos') r.puntos.push(item);
+    else if (sec === 'tareas') { if (!/^ninguna\.?$/i.test(item)) r.tareas.push(item); }
+    else r.resumen.push(l);
+  }
+  if (!r.titulo && !r.puntos.length && !r.tareas.length) { n.resumen = txt.trim(); n.puntos = []; n.tareas = []; return n; }
+  if (r.titulo) n.titulo = r.titulo;
+  n.resumen = r.resumen.join(' ');
+  n.puntos = r.puntos;
+  const viejas = n.tareas || [];
+  n.tareas = r.tareas.map(t => { const m = t.match(/^(.*?)\s*\(([^()]*)\)\s*$/); const texto = m ? m[1] : t; return { texto, cuando: m ? m[2] : '', hecha: !!(viejas.find(v=>v.texto===texto)||{}).hecha }; });
+  n.estado = 'ok';
+  return n;
+}
+
+
+// ---------- Groq (transcribir y resumir por internet) ----------
+const GROQ = 'https://api.groq.com/openai/v1';
+const VOCAB_DEF = 'Maliaño, Novoferm, cerrajería, puerta seccional, puerta cortafuegos, puerta basculante, muelles de torsión, motor, presupuesto, IVA, Santander, Torrelavega, Cantabria';
+const motor = () => { const r = document.querySelector('input[name=motor]:checked'); return r ? r.value : 'groq'; };
+const clave = () => lsGet('notasVoz.groqKey', '');
+const usaGroq = () => motor() === 'groq';
+const LANGS = { spanish:'es', english:'en', french:'fr', portuguese:'pt', german:'de', italian:'it' };
+const EXT_OK = ['flac','mp3','mp4','mpeg','mpga','m4a','ogg','wav','webm'];
+function errGroq(st){
+  const e = new Error(st === 401 ? 'La clave de Groq no vale. Revísala en Ajustes.' : st === 429 ? 'Has llegado al límite gratis de Groq. Espera un rato o usa «En el móvil» en Ajustes.' : st === 413 ? 'El audio es demasiado grande para Groq.' : 'Groq respondió con un error ('+st+').');
+  e.status = st; return e;
+}
+function vocabPrompt(){
+  const v = $('vocab').value.trim();
+  return v ? ('Nota de voz de un autónomo de cerrajería y puertas en Cantabria. ' + v).slice(0, 600) : '';
+}
+function wav(a){
+  const b = new ArrayBuffer(44 + a.length*2), d = new DataView(b);
+  const w = (o, t) => { for (let i=0;i<t.length;i++) d.setUint8(o+i, t.charCodeAt(i)); };
+  w(0,'RIFF'); d.setUint32(4, 36 + a.length*2, true); w(8,'WAVE'); w(12,'fmt '); d.setUint32(16,16,true); d.setUint16(20,1,true); d.setUint16(22,1,true);
+  d.setUint32(24,16000,true); d.setUint32(28,32000,true); d.setUint16(32,2,true); d.setUint16(34,16,true); w(36,'data'); d.setUint32(40, a.length*2, true);
+  for (let i=0;i<a.length;i++){ const v = Math.max(-1, Math.min(1, a[i])); d.setInt16(44+i*2, v<0 ? v*0x8000 : v*0x7fff, true); }
+  return new Blob([b], { type:'audio/wav' });
+}
+// el archivo tal cual si Groq lo admite; si no, en trozos WAV de hasta 10 min cortados en un silencio
+function piezasGroq(){
+  const ext = (S.file.name.split('.').pop() || '').toLowerCase(), ext2 = ext === 'opus' ? 'ogg' : ext;
+  if (EXT_OK.includes(ext2) && S.file.size <= 24e6) return [{ blob:S.file, nombre:'audio.'+ext2 }];
+  return trozos(S.audio, 600, 480).map((p, i) => ({ blob: wav(S.audio.subarray(p.s, p.e)), nombre:'parte'+(i+1)+'.wav' }));
+}
+function subirGroq(blob, nombre, onProg){
+  return new Promise((ok, ko) => {
+    const fd = new FormData();
+    fd.append('file', blob, nombre); fd.append('model', 'whisper-large-v3-turbo'); fd.append('response_format', 'json'); fd.append('temperature', '0');
+    if (LANGS[$('lang').value]) fd.append('language', LANGS[$('lang').value]);
+    const p = vocabPrompt(); if (p) fd.append('prompt', p);
+    const x = new XMLHttpRequest(); S.xhr = x;
+    x.open('POST', GROQ + '/audio/transcriptions'); x.setRequestHeader('Authorization', 'Bearer ' + clave());
+    x.timeout = 300000;
+    x.upload.onprogress = e => { if (e.lengthComputable) onProg(e.loaded / e.total); };
+    x.onload = () => { S.xhr = null; if (x.status === 200) { try { ok(String(JSON.parse(x.responseText).text || '')); } catch(e){ ko(new Error('Groq devolvió algo raro')); } } else ko(errGroq(x.status)); };
+    x.onerror = () => { S.xhr = null; ko(new Error('Sin conexión con Groq. ¿Tienes internet?')); };
+    x.ontimeout = () => { S.xhr = null; ko(new Error('Groq está tardando demasiado. Prueba otra vez.')); };
+    x.onabort = () => { S.xhr = null; ko(new Error('cancelado')); };
+    x.send(fd);
+  });
+}
+async function transcribirGroq(){
+  const piezas = piezasGroq(), textos = [];
+  S.total = piezas.length; S.done = 0;
+  for (let i=0;i<piezas.length;i++){
+    const parte = piezas.length > 1 ? 'Parte '+(i+1)+' de '+piezas.length+' · ' : '';
+    setState('Transcribiendo por internet', parte+'subiendo el audio…', i/piezas.length);
+    const t = await subirGroq(piezas[i].blob, piezas[i].nombre, f => setState('Transcribiendo por internet', parte + (f < 1 ? 'subiendo el audio '+Math.round(f*100)+'%' : 'transcribiendo, unos segundos…'), (i + f*0.8)/piezas.length));
+    const l = limpia(t); if (l) { textos.push(l); $('live').textContent = textos.join(' '); }
+    S.done = i+1; drawWave();
+  }
+  return textos.join(' ').trim();
+}
+async function chatGroq(modelo, texto){
+  const cuerpo = { model: modelo, temperature: 0.2, messages: [{ role:'user', content: promptFor(texto) }] };
+  if (modelo.startsWith('openai/')) cuerpo.reasoning_effort = 'low';
+  const r = await fetch(GROQ + '/chat/completions', { method:'POST', headers:{ 'Authorization':'Bearer '+clave(), 'Content-Type':'application/json' }, body: JSON.stringify(cuerpo) });
+  if (!r.ok) throw errGroq(r.status);
+  const j = await r.json();
+  const t = j && j.choices && j.choices[0] && j.choices[0].message && j.choices[0].message.content;
+  if (!t || !String(t).trim()) throw new Error('El resumen salió vacío');
+  return String(t);
+}
+async function resumirGroq(n){
+  let txt;
+  try { txt = await chatGroq('openai/gpt-oss-120b', n.transcripcion); }
+  catch(e) { if (e.status === 401) throw e; txt = await chatGroq('llama-3.3-70b-versatile', n.transcripcion); }
+  return leerResumen(n, txt);
+}
+function pintarAjustes(){
+  const g = usaGroq();
+  $('groqBox').hidden = !g; $('localBox').hidden = g;
+  $('go').textContent = g ? 'Transcribir y resumir' : 'Transcribir';
+  $('tipoBox').hidden = !g;
+  const k = clave();
+  $('keyMsg').className = k ? 'ok' : 'mal';
+  $('keyMsg').textContent = k ? '✔ Clave guardada (termina en …' + k.slice(-4) + ')' : 'Falta la clave: sin ella no puede transcribir por internet.';
+  $('keyDel').hidden = !k;
+  $('privTxt').textContent = g ? 'El audio se envía cifrado a Groq para transcribirlo y resumirlo; Groq no lo usa para entrenar. Tus notas se quedan guardadas solo en este teléfono.' : 'El audio se transcribe en tu teléfono. A Claude solo va el texto, y solo cuando tú lo envías.';
+  avisoTiempo();
+}
+function abrirAjustes(){ irA('ajustes'); if (!clave()) { $('keyHelp').open = true; $('groqBox').scrollIntoView({ block:'start' }); } }
+document.querySelectorAll('input[name=motor]').forEach(r => r.addEventListener('change', () => { lsSet('notasVoz.motor', motor()); if (!S.busy) cerrarMotores(); pintarAjustes(); }));
+$('keyTest').addEventListener('click', async () => {
+  const k = $('key').value.trim();
+  if (!k) { $('keyMsg').className = 'mal'; $('keyMsg').textContent = 'Primero pega la clave en el cuadro.'; return; }
+  $('keyMsg').className = ''; $('keyMsg').textContent = 'Probando la clave…';
+  try {
+    const r = await fetch(GROQ + '/models', { headers:{ 'Authorization':'Bearer ' + k } });
+    if (r.status === 401) throw errGroq(401);
+    if (!r.ok) throw errGroq(r.status);
+    lsSet('notasVoz.groqKey', k); $('key').value = ''; pintarAjustes(); toast('Clave guardada. ¡Listo!');
+  } catch(e) { $('keyMsg').className = 'mal'; $('keyMsg').textContent = '✘ ' + (e.status === 401 ? 'Esa clave no vale: cópiala otra vez desde Groq.' : e.status ? e.message : 'No se pudo comprobar. ¿Tienes internet?'); }
+});
+$('keyDel').addEventListener('click', () => { try { localStorage.removeItem('notasVoz.groqKey'); } catch(e){} pintarAjustes(); toast('Clave borrada'); });
+$('vocab').addEventListener('change', () => lsSet('notasVoz.vocab', $('vocab').value));
+$('groqRes').addEventListener('click', async () => {
+  if (!S.note || S.busy) return;
+  if (!clave()) { abrirAjustes(); toast('Pon tu clave de Groq en Ajustes'); return; }
+  S.busy = true; $('groqRes').disabled = true; $('groqRes').textContent = 'Resumiendo…';
+  try { const n = await resumirGroq(S.note); await save(n); show(n); toast('Resumen hecho'); }
+  catch(e) { toast(e.message || 'No se pudo resumir'); }
+  finally { S.busy = false; $('groqRes').disabled = false; $('groqRes').textContent = 'Resumir otra vez (automático)'; }
+});
+
+// ---------- flujo principal ----------
+$('pick').addEventListener('click', () => { if (!S.busy) $('file').click(); });
+document.addEventListener('dragover', e => { e.preventDefault(); });
+document.addEventListener('drop', e => { e.preventDefault(); const f = e.dataTransfer && e.dataTransfer.files[0]; if (f) cargarAudio(f); });
+$('file').addEventListener('change', e => { const f = e.target.files[0]; e.target.value = ''; if (f) cargarAudio(f); });
+function avisoTiempo(){
+  if (!S.file || !(S.audio || S.soloGroq)) return;
+  if (usaGroq()) {
+    const n = piezasGroq().length;
+    $('tag').replaceChildren(el('b', null, S.file.name), document.createTextNode(mmss(S.dur)+' min · tardará unos segundos' + (n > 1 ? ' (se envía en '+n+' partes)' : '') + ', según tu conexión'));
+    return;
+  }
+  const medido = lsGet('notasVoz.ritmo', {})[calidad() + ($('gpu').checked ? '+gpu' : '')];
+  const min = r => Math.max(1, Math.round(S.dur/60*r));
+  const cpu = min(MODELOS[calidad()].ritmo / cuantos());
+  let aviso;
+  if (medido) aviso = ' · tardará unos ' + min(medido) + ' min';
+  else if ($('gpu').checked && navigator.gpu) aviso = ' · tardará entre ' + min(MODELOS[calidad()].ritmo * 0.2) + ' y ' + cpu + ' min (depende de si tu móvil puede usar la gráfica; la próxima vez te diré el tiempo exacto)';
+  else aviso = ' · tardará unos ' + cpu + ' min (aprox.; la próxima vez te diré el tiempo exacto)';
+  if ((medido ? min(medido) : cpu) > 15) aviso += ' · deja la pantalla encendida';
+  $('tag').replaceChildren(el('b', null, S.file.name), document.createTextNode(mmss(S.dur)+' min'+aviso));
+}
+async function cargarAudio(f){
+  if (!f || S.busy) return;
+  $('go').disabled = true; S.audio = null; S.total = 0; $('dur').textContent = '0:00'; drawWave();
+  $('tag').replaceChildren(el('b', null, f.name), document.createTextNode('Leyendo el audio…'));
+  try {
+    const r = await decode(f);
+    S.file = f; S.audio = r.audio; S.dur = r.dur; S.done = 0; S.total = 0; S.soloGroq = false;
+    $('dur').textContent = mmss(r.dur);
+    avisoTiempo();
+    $('go').disabled = false; drawWave();
+  } catch(err) {
+    // el teléfono no sabe abrirlo, pero si Groq admite el formato se le manda tal cual
+    const ext = (f.name.split('.').pop() || '').toLowerCase(), ext2 = ext === 'opus' ? 'ogg' : ext;
+    if (usaGroq() && EXT_OK.includes(ext2) && f.size <= 24e6) {
+      S.file = f; S.audio = null; S.dur = 0; S.soloGroq = true; $('go').disabled = false;
+      $('tag').replaceChildren(el('b', null, f.name), document.createTextNode('El teléfono no lo puede reproducir, pero Groq sí puede transcribirlo.'));
+    } else {
+      S.file = null; S.soloGroq = false;
+      $('tag').replaceChildren(el('b', null, 'No se puede leer «' + f.name + '»'), document.createTextNode(usaGroq() ? 'Valen audios mp3, m4a, ogg, opus, wav, webm o flac de menos de 24 MB.' : 'Este formato no se puede abrir en el móvil. Prueba con «Por internet» en Ajustes.'));
+    }
+  }
+}
+
+async function transcribirLocal(){
+  setState('Arrancando el motor de voz', 'Un momento…', 0);
+  await prepararMotores();
+  const parts = trozos(S.audio); S.total = parts.length; S.done = 0;
+  const textos = new Array(parts.length).fill(null); const t0 = performance.now();
+  let sig = 0;
+  const pintar = () => {
+    const listos = []; for (const t of textos) { if (t === null) break; if (t) listos.push(t); }
+    $('live').textContent = listos.join(' '); $('live').scrollTop = 1e6;
+    const left = S.done ? (performance.now()-t0)/S.done*(parts.length-S.done)/1000 : 0;
+    const quien = S.pool[0].dispositivo === 'webgpu' ? 'con la gráfica' : (S.pool.length > 1 ? S.pool.length+' núcleos' : '1 núcleo');
+    setState('Transcribiendo en el móvil', S.done+' de '+parts.length+' trozos · '+quien+(S.done?' · quedan unos '+Math.max(1,Math.round(left/60))+' min':'')+' · no cierres la app', S.done/parts.length);
+    drawWave();
+  };
+  pintar();
+  await Promise.all(S.pool.map(async m => {
+    while (sig < parts.length) {
+      const i = sig++;
+      if (parts[i].silencio) textos[i] = '';
+      else textos[i] = limpia((await m.llamar({ ...msgCargar(), tipo:'trozo', id:i, audio:S.audio.slice(parts[i].s, parts[i].e) })).texto || '');
+      S.done++; pintar();
+    }
+  }));
+  // guarda el ritmo real de este teléfono para avisar mejor la próxima vez
+  if (S.dur > 20) { const r = lsGet('notasVoz.ritmo', {}); r[calidad() + ($('gpu').checked ? '+gpu' : '')] = ((performance.now()-t0)/1000)/S.dur; lsSet('notasVoz.ritmo', r); }
+  return textos.filter(Boolean).join(' ').trim();
+}
+
+$('go').addEventListener('click', async () => {
+  if (!(S.audio || S.soloGroq) || S.busy) return;
+  const g = usaGroq();
+  if (!g && !S.audio) { toast('Este audio solo se puede transcribir «Por internet»'); return; }
+  if (g && !clave()) { abrirAjustes(); toast('Primero pon tu clave de Groq (gratis)'); return; }
+  S.busy = true; $('go').disabled = true; $('pick').disabled = true;
+  try { S.wake = navigator.wakeLock ? await navigator.wakeLock.request('screen') : null; } catch(e){ S.wake = null; }
+  const n = { id: 'n'+Date.now().toString(36)+Math.random().toString(36).slice(2,6), creada: new Date().toISOString(), archivo: S.file.name, duracion: Math.round(S.dur), titulo: S.file.name.replace(/\.[^.]+$/,''), resumen:'', puntos:[], tareas:[], transcripcion:'', estado:'transcribiendo', version: VERSION };
+  try {
+    n.transcripcion = g ? await transcribirGroq() : await transcribirLocal();
+    if (!n.transcripcion) { endState(); toast('No se ha oído nada en el audio'); return; }
+    n.estado = 'sin-resumen'; await save(n);
+    let aviso = g ? '' : 'Transcrito. Ahora pulsa «Resumir en Claude».';
+    if (g) {
+      setState('Resumiendo', 'Unos segundos…', 0.97);
+      try { await resumirGroq(n); await save(n); }
+      catch(e) { aviso = 'Transcrito, pero el resumen falló: ' + (e.message || '') + ' Puedes reintentarlo abajo.'; }
+    }
+    endState(); show(n); if (aviso) toast(aviso);
+  } catch(err) {
+    endState();
+    if (err && err.message !== 'cancelado') toast((err.message||String(err)).slice(0,140));
+    if (n.transcripcion) await save(n);
+  } finally {
+    S.busy = false; $('go').disabled = !(S.audio || S.soloGroq); $('pick').disabled = false; S.done = 0; S.total = 0; drawWave();
+    try { S.wake && S.wake.release(); } catch(e){}
+  }
+});
+
+$('cancel').addEventListener('click', () => {
+  if (S.xhr) { try { S.xhr.abort(); } catch(e){} }
+  cerrarMotores(); S.done = 0; S.total = 0; drawWave(); endState();
+});
+
+// ---------- ficha de una nota ----------
+function textoResumen(n){
+  const hayPuntos = n.puntos && n.puntos.length;
+  let t = n.titulo + '\n' + fecha(n.creada);
+  if (n.resumen || !hayPuntos) t += '\n\n' + (n.resumen || n.transcripcion);
+  if (hayPuntos) t += '\n\nPuntos clave:\n' + n.puntos.map(p=>'• '+p).join('\n');
+  if (n.tareas && n.tareas.length) t += '\n\nTareas:\n' + n.tareas.map(x=>(x.hecha?'✔ ':'☐ ')+x.texto+(x.cuando?' ('+x.cuando+')':'')).join('\n');
+  return t;
+}
+function show(n){
+  irA('audio'); S.note = n; $('sheet').hidden = false; $('confirm').classList.remove('on');
+  $('nTitle').textContent = n.titulo || 'Nota sin título';
+  $('nMeta').textContent = fecha(n.creada) + ' · ' + mmss(n.duracion||0) + ' min · ' + (n.archivo||'');
+  $('nRes').textContent = n.resumen || (n.estado==='sin-resumen' ? 'Sin resumen todavía.' : '');
+  $('nRes').hidden = !$('nRes').textContent;
+  $('nPuntosBox').hidden = !(n.puntos && n.puntos.length);
+  $('nPuntos').replaceChildren(...(n.puntos||[]).map(p=>el('li', null, p)));
+  $('nTareasBox').hidden = !(n.tareas && n.tareas.length);
+  $('nTareas').replaceChildren(...(n.tareas||[]).map((t,i) => {
+    const row = el('label', 'task'+(t.hecha?' done':'')); const cb = el('input'); cb.type='checkbox'; cb.checked=!!t.hecha;
+    const sp = el('span', null, t.texto); if (t.cuando) sp.appendChild(el('small', null, t.cuando));
+    cb.addEventListener('change', () => { t.hecha = cb.checked; row.classList.toggle('done', cb.checked); save(n); });
+    row.append(cb, sp); return row;
+  }));
+  $('nTrans').textContent = n.transcripcion || '';
+  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(textoResumen(n));
+  const tiene = !!(n.resumen || (n.puntos && n.puntos.length));
+  $('claudeBox').hidden = tiene; $('redo').hidden = !tiene;
+  $('copy').hidden = !tiene; $('wa').hidden = !tiene; $('toVoz').hidden = !tiene;
+  $('paste').value = '';
+  $('groqResRow').hidden = !usaGroq();
+  enlaceClaude();
+  $('sheet').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth', block:'start' });
+}
+async function copiar(t){ try { await navigator.clipboard.writeText(t); toast('Copiado'); } catch(e){ toast('No se pudo copiar'); } }
+$('copy').addEventListener('click', () => S.note && copiar(textoResumen(S.note)));
+$('copyT').addEventListener('click', () => S.note && copiar(S.note.transcripcion||''));
+$('redo').addEventListener('click', () => { $('claudeBox').hidden = false; $('redo').hidden = true; $('claudeBox').scrollIntoView({block:'center'}); });
+function enlaceClaude(){ if (S.note) $('toClaude').href = 'https://claude.ai/new?q=' + encodeURIComponent(promptFor(S.note.transcripcion||'')); }
+function ponerTipo(t){ t = t === 'puntos' ? 'puntos' : 'completo'; document.querySelectorAll('input[name=tipo],input[name=tipoA]').forEach(r => { r.checked = r.value === t; }); }
+document.querySelectorAll('input[name=tipo],input[name=tipoA]').forEach(r => r.addEventListener('change', () => { if (!r.checked) return; ponerTipo(r.value); lsSet('notasVoz.tipoResumen', r.value); enlaceClaude(); }));
+ponerTipo(lsGet('notasVoz.tipoResumen', 'completo'));
+$('copyP').addEventListener('click', () => S.note && copiar(promptFor(S.note.transcripcion||'')));
+$('pasteBtn').addEventListener('click', async () => { try { $('paste').value = await navigator.clipboard.readText(); } catch(e){ toast('Mantén pulsado el cuadro y elige «Pegar»'); } });
+$('saveRes').addEventListener('click', async () => {
+  const t = $('paste').value.trim(); if (!S.note) return;
+  if (!t) { toast('Primero pega la respuesta de Claude'); return; }
+  const n = leerResumen(S.note, t); await save(n); show(n); toast('Resumen guardado');
+});
+$('del').addEventListener('click', () => $('confirm').classList.add('on'));
+$('delNo').addEventListener('click', () => $('confirm').classList.remove('on'));
+$('delYes').addEventListener('click', async () => {
+  const n = S.note; if (!n) return;
+  S.notes = S.notes.filter(x=>x.id!==n.id); renderList(); $('sheet').hidden = true; S.note = null; irA('lista');
+  try { await S.store.del(n.id); } catch(e){} try { await local.del(n.id); } catch(e){}
+  toast('Nota borrada');
+});
+
+// ---------- lista ----------
+function renderList(){
+  const q = $('q').value.trim().toLowerCase();
+  const arr = S.notes.filter(n => !q || [n.titulo,n.resumen,n.transcripcion,(n.puntos||[]).join(' '),(n.tareas||[]).map(t=>t.texto).join(' ')].join(' ').toLowerCase().includes(q));
+  const box = $('list');
+  if (!arr.length) { box.replaceChildren(el('div','empty', q ? 'Nada coincide con la búsqueda.' : 'Aún no hay notas. Elige un audio arriba para empezar.')); }
+  else box.replaceChildren(...arr.map(n => {
+    const b = el('button','item'); const pendientes = (n.tareas||[]).filter(t=>!t.hecha).length;
+    b.append(el('b', null, n.titulo||'Nota'), el('span', null, fecha(n.creada)), el('em', null, (pendientes? pendientes+' tarea'+(pendientes>1?'s':'')+' pendiente'+(pendientes>1?'s':'')+' · ':'') + (n.resumen || (n.puntos||[]).join(' · ') || n.transcripcion || '')));
+    b.addEventListener('click', () => show(n)); return b;
+  }));
+  $('xlsx').hidden = !S.notes.length; $('wordAll').hidden = !S.notes.length;
+  const pend = S.notes.reduce((t, n) => t + (n.tareas||[]).filter(x => !x.hecha).length, 0);
+  $('badge').hidden = !pend; $('badge').textContent = pend > 99 ? '99+' : pend;
+  $('badge').title = pend + ' tareas pendientes';
+}
+$('q').addEventListener('input', renderList);
+
+function bajar(nombre, blob){ const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = nombre; document.body.appendChild(a); a.click(); setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); }, 2000); }
+$('xlsx').addEventListener('click', () => {
+  if (!window.XLSX) { toast('Falta conexión para el Excel'); return; }
+  const filas = S.notes.map(n => ({ 'Fecha': fecha(n.creada), 'Título': n.titulo, 'Duración (min)': mmss(n.duracion||0), 'Resumen': n.resumen, 'Puntos clave': (n.puntos||[]).join('\n'), 'Tareas': (n.tareas||[]).map(t=>(t.hecha?'✔ ':'☐ ')+t.texto+(t.cuando?' ('+t.cuando+')':'')).join('\n'), 'Transcripción': n.transcripcion, 'Archivo': n.archivo, 'ID': n.id, 'Creada': n.creada, 'Segundos': n.duracion||0, 'Datos tareas': JSON.stringify(n.tareas||[]) }));
+  const ws = XLSX.utils.json_to_sheet(filas); ws['!cols'] = [{wch:17},{wch:30},{wch:10},{wch:60},{wch:50},{wch:50},{wch:80},{wch:24},{wch:14},{wch:24},{wch:8},{wch:20}];
+  const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, 'Notas');
+  const d = new Date();
+  bajar('copia-notas-de-voz-'+d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'.xlsx', new Blob([XLSX.write(wb, { bookType:'xlsx', type:'array' })], {type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}));
+});
+$('imp').addEventListener('click', () => $('impFile').click());
+$('impFile').addEventListener('change', async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  if (!window.XLSX) { toast('Falta conexión para leer el Excel'); return; }
+  try {
+    const wb = XLSX.read(await f.arrayBuffer(), { type:'array' });
+    const filas = XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]], { defval:'' });
+    let nuevas = 0;
+    for (const r of filas) {
+      const id = String(r['ID']||'').trim(); if (!id || S.notes.some(x=>x.id===id)) continue;
+      let tareas = []; try { tareas = JSON.parse(r['Datos tareas']||'[]'); } catch(e2){}
+      const n = { id, creada: String(r['Creada']||new Date().toISOString()), archivo: String(r['Archivo']||''), duracion: Number(r['Segundos'])||0, titulo: String(r['Título']||'Nota'), resumen: String(r['Resumen']||''), puntos: String(r['Puntos clave']||'').split('\n').filter(Boolean), tareas, transcripcion: String(r['Transcripción']||''), estado: r['Resumen'] ? 'ok' : 'sin-resumen', version: VERSION };
+      S.notes.push(n); await local.put(n); nuevas++;
+    }
+    S.notes.sort((a,b)=> (b.creada||'').localeCompare(a.creada||'')); renderList();
+    toast(nuevas ? 'Recuperadas '+nuevas+' notas' : 'No había notas nuevas en ese Excel');
+  } catch(err) { toast('No se pudo leer ese Excel'); }
+});
+
+
+// ---------- pestañas ----------
+function irA(v){
+  document.querySelectorAll('.view').forEach(x => { x.hidden = x.id !== 'v-' + v; });
+  document.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', String(t.dataset.v === v)));
+  if (v === 'audio') requestAnimationFrame(drawWave);
+  window.scrollTo(0, 0);
+}
+document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => irA(t.dataset.v)));
+
+// ---------- cargar librerías solo cuando hacen falta ----------
+const cargarScript = (src, global) => window[global] ? Promise.resolve(window[global]) : new Promise((ok, ko) => {
+  const s = document.createElement('script'); s.src = src; s.onload = () => ok(window[global]); s.onerror = () => ko(new Error('Sin conexión para cargar ' + global)); document.head.appendChild(s);
+});
+
+// ---------- Word ----------
+const nombreArchivo = t => (String(t||'nota').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\w\s-]/g,'').trim().replace(/\s+/g,'-').toLowerCase().slice(0,50) || 'nota');
+// icono de marca en PNG para el Word (documento con la esquina doblada naranja)
+async function marcaPNG(){
+  const c = document.createElement('canvas'); c.width = 100; c.height = 140; const g = c.getContext('2d');
+  g.lineJoin = 'round'; g.lineCap = 'round';
+  g.strokeStyle = '#2f5d4e'; g.lineWidth = 8; g.beginPath(); g.moveTo(10,12); g.lineTo(64,12); g.lineTo(90,38); g.lineTo(90,128); g.lineTo(10,128); g.closePath(); g.stroke();
+  g.fillStyle = '#e8730c'; g.beginPath(); g.moveTo(64,12); g.lineTo(64,38); g.lineTo(90,38); g.closePath(); g.fill();
+  g.lineWidth = 7; [[66,74],[86,74],[106,56]].forEach(([y,x2]) => { g.beginPath(); g.moveTo(26,y); g.lineTo(x2,y); g.stroke(); });
+  return new Promise(ok => c.toBlob(async b => ok(new Uint8Array(await b.arrayBuffer())), 'image/png'));
+}
+async function wordDe(notas, titulo){
+  const D = await import('https://cdn.jsdelivr.net/npm/docx@9.5.1/+esm');
+  const logo = await marcaPNG();
+  const VERDE = '2F5D4E', GRIS = '5A635E';
+  const hijos = [];
+  if (notas.length > 1) {
+    hijos.push(new D.Paragraph({ children:[new D.TextRun({ text: titulo, bold:true, size:44, color:VERDE })], spacing:{ after:120 } }));
+    hijos.push(new D.Paragraph({ children:[new D.TextRun({ text: notas.length + ' notas · descargado el ' + fecha(new Date().toISOString()), color:GRIS, size:20 })], spacing:{ after:240 } }));
+  }
+  notas.forEach((n, i) => {
+    hijos.push(new D.Paragraph({ heading: D.HeadingLevel.HEADING_1, pageBreakBefore: notas.length > 1 && i > 0, children:[new D.TextRun({ text: n.titulo || 'Nota', bold:true, size:36, color:VERDE })], spacing:{ after:80 },
+      border:{ bottom:{ style: D.BorderStyle.SINGLE, size:12, color:VERDE, space:4 } } }));
+    hijos.push(new D.Paragraph({ children:[new D.TextRun({ text: fecha(n.creada) + '   ·   ' + mmss(n.duracion||0) + ' min   ·   ' + (n.archivo||''), color:GRIS, size:19 })], spacing:{ after:240 } }));
+    const h2 = t => new D.Paragraph({ heading: D.HeadingLevel.HEADING_2, children:[new D.TextRun({ text:t, bold:true, size:26, color:VERDE })], spacing:{ before:200, after:80 } });
+    if (n.resumen) { hijos.push(h2('Resumen')); hijos.push(new D.Paragraph({ children:[new D.TextRun({ text:n.resumen, size:23 })], spacing:{ after:120, line:300 } })); }
+    if ((n.puntos||[]).length) { hijos.push(h2('Puntos clave')); n.puntos.forEach(p => hijos.push(new D.Paragraph({ bullet:{ level:0 }, children:[new D.TextRun({ text:p, size:23 })], spacing:{ after:60 } }))); }
+    if ((n.tareas||[]).length) { hijos.push(h2('Tareas')); n.tareas.forEach(t => hijos.push(new D.Paragraph({ children:[new D.TextRun({ text:(t.hecha ? '☒  ' : '☐  '), size:24 }), new D.TextRun({ text:t.texto, size:23, strike:!!t.hecha }), ...(t.cuando ? [new D.TextRun({ text:'  (' + t.cuando + ')', size:21, color:'B84300', bold:true })] : [])], spacing:{ after:60 } }))); }
+    if (n.transcripcion) { hijos.push(h2('Transcripción completa')); hijos.push(new D.Paragraph({ children:[new D.TextRun({ text:n.transcripcion, size:20, color:'3A403C' })], spacing:{ line:300 } })); }
+  });
+  const doc = new D.Document({ creator:'Notas de voz', title: titulo, styles:{ default:{ document:{ run:{ font:'Calibri' } } } },
+    sections:[{ properties:{ page:{ margin:{ top:1134, bottom:1134, left:1134, right:1134 } } },
+      headers:{ default: new D.Header({ children:[ new D.Paragraph({ alignment: D.AlignmentType.RIGHT, children:[ new D.TextRun({ text:'Notas de voz  ', color:'5A635E', size:16 }), new D.ImageRun({ type:'png', data: logo, transformation:{ width:15, height:21 } }) ] }) ] }) },
+      children: hijos }] });
+  return D.Packer.toBlob(doc);
+}
+async function bajarWord(notas, titulo, archivo, btn){
+  const txt = btn.textContent; btn.disabled = true; btn.textContent = 'Preparando el Word…';
+  try { bajar(archivo, await wordDe(notas, titulo)); toast('Word descargado'); }
+  catch(e) { toast(e.message && e.message.includes('conexión') ? e.message : 'No se pudo crear el Word. ¿Tienes internet?'); }
+  finally { btn.disabled = false; btn.textContent = txt; }
+}
+$('word1').addEventListener('click', () => { if (S.note) bajarWord([S.note], S.note.titulo, nombreArchivo(S.note.titulo) + '.docx', $('word1')); });
+$('wordAll').addEventListener('click', () => { const d = new Date(); bajarWord(S.notes, 'Notas de voz', 'notas-de-voz-' + d.getFullYear() + pad(d.getMonth()+1) + pad(d.getDate()) + '.docx', $('wordAll')); });
+
+// ---------- documento a voz ----------
+const DV = { trozos:[], i:0, leyendo:false, pausa:false, mp3:null, cancelar:false };
+function contarDoc(){
+  const t = $('docText').value.trim();
+  const min = t.length / 14 / 60;
+  $('docInfo').textContent = t ? (t.length.toLocaleString('es-ES') + ' letras · unos ' + Math.max(1, Math.round(min)) + ' min de audio') : '';
+}
+$('docText').addEventListener('input', contarDoc);
+$('docPick').addEventListener('click', () => $('docFile').click());
+$('docFile').addEventListener('change', async e => {
+  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+  const ext = (f.name.split('.').pop() || '').toLowerCase();
+  $('docName').textContent = 'Leyendo ' + f.name + '…';
+  try {
+    let t = '';
+    if (ext === 'pdf') {
+      const pdfjs = await import('https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.min.mjs');
+      pdfjs.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.4.168/pdf.worker.min.mjs';
+      const pdf = await pdfjs.getDocument({ data: new Uint8Array(await f.arrayBuffer()) }).promise;
+      const pags = [];
+      for (let p = 1; p <= pdf.numPages; p++) {
+        const c = await (await pdf.getPage(p)).getTextContent();
+        let linea = '', lineas = [];
+        for (const it of c.items) { linea += it.str; if (it.hasEOL) { lineas.push(linea); linea = ''; } }
+        if (linea) lineas.push(linea);
+        pags.push(lineas.join('\n'));
+      }
+      t = pags.join('\n\n');
+      if (!t.trim()) throw new Error('Este PDF es una imagen escaneada: no tiene texto que leer.');
+    } else if (ext === 'docx') {
+      const m = await cargarScript('https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js', 'mammoth');
+      t = (await m.extractRawText({ arrayBuffer: await f.arrayBuffer() })).value;
+    } else if (ext === 'doc') {
+      throw new Error('Los .doc antiguos no se pueden leer. Guárdalo como .docx o PDF.');
+    } else {
+      t = await f.text();
+    }
+    $('docText').value = t.replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+    $('docName').textContent = f.name; contarDoc(); pararLectura(); $('mOut').hidden = true;
+  } catch(err) { $('docName').textContent = 'Sin documento'; toast(err.message || 'No se pudo leer ese documento'); }
+});
+// trocea en frases de hasta ~300 letras
+function frases(t, max = 300){
+  const out = [];
+  for (const par of t.split(/\n\s*\n|\n/)) {
+    const p = par.trim(); if (!p) continue;
+    const fr = p.match(/[^.!?;:]+[.!?;:]*\s*/g) || [p];
+    let cur = '';
+    for (const f of fr) {
+      if ((cur + f).length > max && cur) { out.push(cur.trim()); cur = ''; }
+      if (f.length > max) { for (let i = 0; i < f.length; i += max) out.push(f.slice(i, i + max).trim()); }
+      else cur += f;
+    }
+    if (cur.trim()) out.push(cur.trim());
+  }
+  return out;
+}
+// voces del teléfono
+function vocesES(){
+  const vs = (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(v => /^es/i.test(v.lang));
+  const sel = $('sVoz'), antes = sel.value || lsGet('notasVoz.vozTel', '');
+  sel.replaceChildren(...(vs.length ? vs : [{ name:'Voz del teléfono', lang:'es-ES', voiceURI:'' }]).map(v => { const o = el('option', null, v.name.replace(/\s*\(.*?\)\s*/g,' ').trim() + ' · ' + v.lang); o.value = v.voiceURI || ''; return o; }));
+  if (antes && [...sel.options].some(o => o.value === antes)) sel.value = antes;
+}
+if (window.speechSynthesis) { vocesES(); speechSynthesis.onvoiceschanged = vocesES; }
+else { $('sPlay').disabled = true; $('sNow').hidden = false; $('sNow').textContent = 'Este navegador no puede leer en voz alta.'; }
+$('sVoz').addEventListener('change', () => lsSet('notasVoz.vozTel', $('sVoz').value));
+function botonesLectura(){ $('sPause').disabled = !DV.leyendo; $('sStop').disabled = !DV.leyendo; $('sPause').textContent = DV.pausa ? 'Seguir' : 'Pausa'; $('sPlay').disabled = DV.leyendo; }
+function pararLectura(){ DV.leyendo = false; DV.pausa = false; try { speechSynthesis.cancel(); } catch(e){} $('sNow').hidden = true; botonesLectura(); }
+function leerSiguiente(){
+  if (!DV.leyendo) return;
+  if (DV.i >= DV.trozos.length) { pararLectura(); toast('Lectura terminada'); return; }
+  const u = new SpeechSynthesisUtterance(DV.trozos[DV.i]);
+  const v = speechSynthesis.getVoices().find(x => x.voiceURI === $('sVoz').value);
+  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'es-ES';
+  u.rate = +$('sVel').value;
+  u.onend = () => { if (!DV.leyendo || DV.pausa) return; DV.i++; leerSiguiente(); };
+  u.onerror = e => { if (e.error === 'interrupted' || e.error === 'canceled') return; pararLectura(); toast('El teléfono no pudo leerlo'); };
+  $('sNow').hidden = false; $('sNow').textContent = DV.trozos[DV.i];
+  speechSynthesis.speak(u);
+}
+$('sPlay').addEventListener('click', () => {
+  const t = $('docText').value.trim(); if (!t) { toast('Primero elige un documento o escribe un texto'); return; }
+  try { speechSynthesis.cancel(); } catch(e){}
+  DV.trozos = frases(t, 220); DV.i = 0; DV.leyendo = true; DV.pausa = false; botonesLectura(); leerSiguiente();
+});
+// pausar con cancel y volver a empezar la frase: pause() falla en muchos Android
+$('sPause').addEventListener('click', () => {
+  if (!DV.leyendo) return;
+  if (!DV.pausa) { DV.pausa = true; try { speechSynthesis.cancel(); } catch(e){} }
+  else { DV.pausa = false; leerSiguiente(); }
+  botonesLectura();
+});
+$('sStop').addEventListener('click', pararLectura);
+$('sVel').addEventListener('change', () => { if (DV.leyendo && !DV.pausa) { try { speechSynthesis.cancel(); } catch(e){} setTimeout(leerSiguiente, 50); } });
+
+// MP3 con voz neuronal (Piper) dentro del teléfono
+const VOCES = {
+  h: { url:'https://huggingface.co/diffusionstudio/piper-voices/resolve/main/es/es_ES/davefx/medium/es_ES-davefx-medium.onnx', sid:null },
+  m: { url:'https://huggingface.co/diffusionstudio/piper-voices/resolve/main/es/es_ES/sharvard/medium/es_ES-sharvard-medium.onnx', sid:1 }
+};
+const PIPER_WASM = 'https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm@1.0.0/build/piper_phonemize';
+const TTS = { ort:null, ph:null, voz:null, ses:null, cfg:null };
+async function bajarConCache(url, onProg){
+  let cache = null; try { cache = await caches.open('notasVoz-voces'); const r = await cache.match(url); if (r) return await r.arrayBuffer(); } catch(e){ cache = null; }
+  const r = await fetch(url); if (!r.ok) throw new Error('No se pudo descargar la voz (' + r.status + ')');
+  const total = +(r.headers.get('content-length') || 0), rd = r.body.getReader(), partes = []; let n = 0;
+  for (;;) { const { done, value } = await rd.read(); if (done) break; partes.push(value); n += value.length; onProg && onProg(n, total); }
+  const blob = new Blob(partes);
+  if (cache) { try { await cache.put(url, new Response(blob)); } catch(e){} }
+  return await blob.arrayBuffer();
+}
+async function prepararVoz(k){
+  if (!TTS.ort) { TTS.ort = await cargarScript('https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/1.18.0/ort.min.js', 'ort'); TTS.ort.env.wasm.wasmPaths = 'https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/1.18.0/'; TTS.ort.env.wasm.numThreads = 1; }
+  if (!TTS.ph) TTS.ph = await import('https://cdn.jsdelivr.net/npm/@diffusionstudio/vits-web@1.0.3/dist/piper-DeOu3H9E.js');
+  if (TTS.voz === k && TTS.ses) return;
+  const v = VOCES[k];
+  TTS.cfg = JSON.parse(new TextDecoder().decode(await bajarConCache(v.url + '.json')));
+  const modelo = await bajarConCache(v.url, (a, t) => mEstado('Descargando la voz', 'Solo la primera vez: ' + mb(a) + (t ? ' de ' + mb(t) : '') + '. Mejor con wifi.', t ? a/t : 0));
+  mEstado('Preparando la voz', 'Un momento…', 0);
+  TTS.ses = await TTS.ort.InferenceSession.create(modelo); TTS.voz = k;
+}
+async function fonemas(txt){
+  const lineas = [];
+  const mod = await TTS.ph.createPiperPhonemize({ print: l => { try { lineas.push(JSON.parse(l).phoneme_ids); } catch(e){} }, printErr: () => {},
+    locateFile: l => l.endsWith('.wasm') ? PIPER_WASM + '.wasm' : l.endsWith('.data') ? PIPER_WASM + '.data' : l });
+  mod.callMain(['-l', TTS.cfg.espeak.voice, '--input', JSON.stringify([{ text: txt }]), '--espeak_data', '/espeak-ng-data']);
+  return lineas.flat();
+}
+async function sintetizar(txt){
+  const ids = await fonemas(txt); if (!ids.length) return new Float32Array(0);
+  const O = TTS.ort, inf = TTS.cfg.inference;
+  const ent = { input: new O.Tensor('int64', BigInt64Array.from(ids.map(BigInt)), [1, ids.length]), input_lengths: new O.Tensor('int64', BigInt64Array.from([BigInt(ids.length)])),
+    scales: new O.Tensor('float32', Float32Array.from([inf.noise_scale, inf.length_scale, inf.noise_w]), [3]) };
+  if (VOCES[TTS.voz].sid != null) ent.sid = new O.Tensor('int64', BigInt64Array.from([BigInt(VOCES[TTS.voz].sid)]));
+  const { output } = await TTS.ses.run(ent);
+  return output.data;
+}
+function mEstado(t, txt, f){ $('mState').hidden = false; $('mTitle').textContent = t; $('mText').textContent = txt || ''; $('mBar').style.width = Math.round(Math.min(1, f||0)*100) + '%'; }
+$('mGo').addEventListener('click', async () => {
+  const t = $('docText').value.trim(); if (!t) { toast('Primero elige un documento o escribe un texto'); return; }
+  $('mGo').disabled = true; $('mOut').hidden = true; DV.cancelar = false;
+  try { S.wake = navigator.wakeLock ? await navigator.wakeLock.request('screen') : S.wake; } catch(e){}
+  try {
+    mEstado('Preparando', 'Un momento…', 0);
+    await prepararVoz($('mVoz').value);
+    const lame = await cargarScript('https://cdnjs.cloudflare.com/ajax/libs/lamejs/1.2.1/lame.min.js', 'lamejs');
+    const sr = TTS.cfg.audio.sample_rate, enc = new lame.Mp3Encoder(1, sr, 64), mp3 = [];
+    const pausa = new Int16Array(Math.round(sr * 0.25));
+    const trozos = frases(t, 300), t0 = performance.now();
+    for (let i = 0; i < trozos.length; i++) {
+      if (DV.cancelar) throw new Error('cancelado');
+      const quedan = i ? (performance.now() - t0) / i * (trozos.length - i) / 1000 : 0;
+      mEstado('Creando el MP3', 'Frase ' + (i+1) + ' de ' + trozos.length + (i ? ' · quedan unos ' + (quedan < 90 ? Math.max(1, Math.round(quedan)) + ' s' : Math.round(quedan/60) + ' min') : '') + ' · no cierres la app', i / trozos.length);
+      await new Promise(r => setTimeout(r, 0));
+      const f = await sintetizar(trozos[i]);
+      const pcm = new Int16Array(f.length); for (let j = 0; j < f.length; j++) { const v = Math.max(-1, Math.min(1, f[j])); pcm[j] = v < 0 ? v * 0x8000 : v * 0x7fff; }
+      for (const blk of [pcm, pausa]) for (let j = 0; j < blk.length; j += 1152) { const b = enc.encodeBuffer(blk.subarray(j, j + 1152)); if (b.length) mp3.push(b); }
+    }
+    mp3.push(enc.flush());
+    const blob = new Blob(mp3, { type:'audio/mpeg' });
+    if (DV.mp3) URL.revokeObjectURL(DV.mp3);
+    DV.mp3 = URL.createObjectURL(blob);
+    $('mAudio').src = DV.mp3; $('mDown').href = DV.mp3;
+    const base = ($('docName').textContent && $('docName').textContent !== 'Sin documento') ? $('docName').textContent.replace(/\.[^.]+$/, '') : 'texto';
+    $('mDown').download = nombreArchivo(base) + '.mp3';
+    $('mSize').textContent = 'Tamaño: ' + (blob.size/1e6).toLocaleString('es-ES', { maximumFractionDigits:1 }) + ' MB';
+    $('mOut').hidden = false; $('mState').hidden = true; toast('MP3 listo');
+  } catch(e) {
+    $('mState').hidden = true;
+    if (e.message !== 'cancelado') toast((e.message || 'No se pudo crear el MP3').slice(0, 140));
+  } finally { $('mGo').disabled = false; try { S.wake && S.wake.release(); } catch(e){} }
+});
+$('mCancel').addEventListener('click', () => { DV.cancelar = true; });
+$('toVoz').addEventListener('click', () => { if (!S.note) return; $('docText').value = textoResumen(S.note).replace(/[☐✔•]/g, ''); $('docName').textContent = S.note.titulo; contarDoc(); pararLectura(); $('mOut').hidden = true; irA('doc'); });
+
+// ---------- instalable: funciona sin conexión cuando está publicada en una web ----------
+if ('serviceWorker' in navigator && location.protocol === 'https:') { navigator.serviceWorker.register('sw.js').catch(() => {}); }
+
+// ---------- arranque ----------
+$('lang').value = lsGet(LS_LANG, 'spanish');
+$('vocab').value = lsGet('notasVoz.vocab', VOCAB_DEF);
+{ const m = lsGet('notasVoz.motor', 'groq'); document.querySelectorAll('input[name=motor]').forEach(r => { r.checked = r.value === (m === 'local' ? 'local' : 'groq'); }); }
+pintarAjustes();
+
+$('cal').value = lsGet('notasVoz.calidad', 'alta');
+$('gpu').checked = lsGet('notasVoz.gpu', true);
+$('gpu').addEventListener('change', () => { lsSet('notasVoz.gpu', $('gpu').checked); if (!S.busy) cerrarMotores(); avisoTiempo(); });
+$('cal').addEventListener('change', () => { lsSet('notasVoz.calidad', $('cal').value); if (!S.busy) cerrarMotores(); avisoTiempo(); });
+$('lang').addEventListener('change', () => lsSet(LS_LANG, $('lang').value));
+renderList();
+initStore();
+window.addEventListener('load', renderList);
+}
+</script>
+</body>
+</html>
